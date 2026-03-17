@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kabon Garden Hotel</title>
+    <meta
+      name="description"
+      content="Kabon Garden Hotel — comfortable rooms, great views, and a relaxing stay."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script defer src="./js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevate-on-scroll="true">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Kabon Garden home">
+          <span class="brand-mark" aria-hidden="true">KG</span>
+          <span class="brand-text">
+            <span class="brand-name">Kabon Garden</span>
+            <span class="brand-sub">Hotel</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-controls="nav-links"
+            aria-expanded="false"
+          >
+            <span class="nav-toggle-lines" aria-hidden="true"></span>
+            <span class="sr-only">Menu</span>
+          </button>
+
+          <div class="nav-links" id="nav-links">
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a class="btn btn-primary" href="#booking">Book now</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-label="Kabon Garden overview">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="pill">
+              <span class="dot" aria-hidden="true"></span>
+              Comfortable stays • Peaceful atmosphere
+            </p>
+            <h1>Stay at Kabon Garden Hotel.</h1>
+            <p class="lead">
+              Modern rooms, relaxing spaces, and a welcoming experience — perfect for
+              business or leisure.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#booking">Check availability</a>
+              <a class="btn btn-ghost" href="#rooms">Explore rooms</a>
+            </div>
+
+            <div class="stats" role="list" aria-label="Highlights">
+              <div class="stat" role="listitem">
+                <div class="stat-k">Comfort</div>
+                <div class="stat-v">Premium bedding</div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="stat-k">Relax</div>
+                <div class="stat-v">Pool & lounge</div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="stat-k">Service</div>
+                <div class="stat-v">Friendly support</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media" aria-label="Featured photos">
+            <figure class="hero-card hero-card--tall">
+              <img
+                src="./assets/images/room-1.png"
+                alt="A bright, modern hotel room with a large bed"
+                loading="eager"
+                decoding="async"
+              />
+              <figcaption>Deluxe comfort</figcaption>
+            </figure>
+            <figure class="hero-card">
+              <img
+                src="./assets/images/pool.png"
+                alt="A swimming pool with lounge chairs"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Poolside relaxation</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="rooms" aria-label="Rooms">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Rooms</h2>
+              <p class="muted">
+                Choose the space that fits your stay. Prices are in Kenya Shillings (KES) per night.
+              </p>
+            </div>
+            <a class="btn btn-ghost" href="#booking">Book a room</a>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-media">
+                <img
+                  src="./assets/images/room-1.png"
+                  alt="Room option 1"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-body">
+                <div class="title-row">
+                  <h3>Deluxe Room</h3>
+                  <div class="price" aria-label="Price per night">KES 6,500 / night</div>
+                </div>
+                <p class="muted">
+                  Spacious, bright, and designed for comfort — ideal for couples or
+                  solo travelers.
+                </p>
+                <ul class="meta">
+                  <li>1–2 guests</li>
+                  <li>Wi‑Fi</li>
+                  <li>Work desk</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-primary" href="#booking" data-prefill-room="Deluxe Room"
+                    >Reserve</a
+                  >
+                  <button class="btn btn-ghost" type="button" data-open-lightbox="./assets/images/room-1.png">
+                    View photo
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img
+                  src="./assets/images/room-2.png"
+                  alt="Room option 2"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-body">
+                <div class="title-row">
+                  <h3>Executive Room</h3>
+                  <div class="price" aria-label="Price per night">KES 8,500 / night</div>
+                </div>
+                <p class="muted">
+                  A premium feel with extra space — great for business stays and
+                  longer visits.
+                </p>
+                <ul class="meta">
+                  <li>1–2 guests</li>
+                  <li>City view</li>
+                  <li>Comfort seating</li>
+                </ul>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-primary"
+                    href="#booking"
+                    data-prefill-room="Executive Room"
+                    >Reserve</a
+                  >
+                  <button class="btn btn-ghost" type="button" data-open-lightbox="./assets/images/room-2.png">
+                    View photo
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img
+                  src="./assets/images/pool.png"
+                  alt="Pool area"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Pool & Leisure</h3>
+                <p class="muted">
+                  Cool down and unwind. Perfect for relaxed afternoons and family
+                  time.
+                </p>
+                <ul class="meta">
+                  <li>Outdoor pool</li>
+                  <li>Lounge chairs</li>
+                  <li>Calm setting</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-primary" href="#booking">Plan your stay</a>
+                  <button class="btn btn-ghost" type="button" data-open-lightbox="./assets/images/pool.png">
+                    View photo
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="amenities" aria-label="Amenities">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Amenities</h2>
+              <p class="muted">Everything you need for an easy, comfortable visit.</p>
+            </div>
+          </div>
+
+          <div class="amenities">
+            <div class="amenity">
+              <div class="amenity-ico" aria-hidden="true">🛏️</div>
+              <div>
+                <h3>Comfort-first rooms</h3>
+                <p class="muted">Clean spaces, quality bedding, and a calm atmosphere.</p>
+              </div>
+            </div>
+            <div class="amenity">
+              <div class="amenity-ico" aria-hidden="true">📶</div>
+              <div>
+                <h3>Fast Wi‑Fi</h3>
+                <p class="muted">Stay connected for work, streaming, or calls.</p>
+              </div>
+            </div>
+            <div class="amenity">
+              <div class="amenity-ico" aria-hidden="true">🏊</div>
+              <div>
+                <h3>Pool time</h3>
+                <p class="muted">Relax in the sun or enjoy a refreshing swim.</p>
+              </div>
+            </div>
+            <div class="amenity">
+              <div class="amenity-ico" aria-hidden="true">🧼</div>
+              <div>
+                <h3>Daily housekeeping</h3>
+                <p class="muted">Fresh linens and tidy rooms to keep you comfortable.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery" aria-label="Gallery">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Gallery</h2>
+              <p class="muted">Click any photo to view larger.</p>
+            </div>
+          </div>
+
+          <div class="gallery">
+            <button class="gallery-item" type="button" data-open-lightbox="./assets/images/room-1.png">
+              <img
+                src="./assets/images/room-1.png"
+                alt="Room gallery photo 1"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+            <button class="gallery-item" type="button" data-open-lightbox="./assets/images/pool.png">
+              <img
+                src="./assets/images/pool.png"
+                alt="Pool gallery photo"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+            <button class="gallery-item" type="button" data-open-lightbox="./assets/images/room-2.png">
+              <img
+                src="./assets/images/room-2.png"
+                alt="Room gallery photo 2"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta" id="booking" aria-label="Booking">
+        <div class="container booking">
+          <div class="booking-copy">
+            <h2>Booking request</h2>
+            <p class="muted">
+              Fill in your details and we’ll get back to confirm availability and
+              pricing.
+            </p>
+            <div class="callouts">
+              <div class="callout">
+                <div class="callout-k">Tip</div>
+                <div class="callout-v">
+                  For quick bookings, you can message us on WhatsApp.
+                </div>
+                <div class="callout-actions">
+                  <a
+                    class="btn btn-ghost"
+                    href="https://wa.me/254723216118"
+                    target="_blank"
+                    rel="noreferrer"
+                    >WhatsApp booking</a
+                  >
+                </div>
+              </div>
+              <div class="callout">
+                <div class="callout-k">Photos</div>
+                <div class="callout-v">
+                  When you upload more images, I’ll add them to the gallery and each
+                  room card.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="form" id="booking-form">
+            <div class="grid-2">
+              <label>
+                <span>Full name</span>
+                <input name="name" type="text" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Phone / WhatsApp</span>
+                <input name="phone" type="tel" autocomplete="tel" required />
+              </label>
+            </div>
+
+            <div class="grid-2">
+              <label>
+                <span>Check-in</span>
+                <input name="checkin" type="date" required />
+              </label>
+              <label>
+                <span>Check-out</span>
+                <input name="checkout" type="date" required />
+              </label>
+            </div>
+
+            <div class="grid-2">
+              <label>
+                <span>Guests</span>
+                <select name="guests" required>
+                  <option value="1">1</option>
+                  <option value="2" selected>2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                </select>
+              </label>
+              <label>
+                <span>Room</span>
+                <select name="room" id="room-select" required>
+                  <option value="Deluxe Room">Deluxe Room</option>
+                  <option value="Executive Room">Executive Room</option>
+                  <option value="Not sure">Not sure</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              <span>Notes (optional)</span>
+              <textarea name="notes" rows="4" placeholder="Any special requests?"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send request</button>
+              <p class="form-hint muted">
+                This form opens your email app (you can change to WhatsApp later).
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-label="Contact">
+        <div class="container contact">
+          <div>
+            <h2>Contact</h2>
+            <p class="muted">
+              Kabarnet, Baringo County, Kenya (near Kabarnet KMTC).
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-k">Phone / WhatsApp</div>
+              <div class="contact-v">
+                <a href="tel:+254723216118">0723 216 118</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-k">Email</div>
+              <div class="contact-v">
+                <a href="mailto:anastaciajemwetich06@gmail.com"
+                  >anastaciajemwetich06@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-k">Address</div>
+              <div class="contact-v">Kabarnet, Baringo County, Kenya</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="brand-mark" aria-hidden="true">KG</div>
+          <div>
+            <div class="brand-name">Kabon Garden Hotel</div>
+            <div class="muted">Comfortable stays • Peaceful atmosphere</div>
+          </div>
+        </div>
+        <div class="footer-links" aria-label="Footer">
+          <a href="#rooms">Rooms</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Booking</a>
+        </div>
+        <div class="footer-copy muted">
+          © <span id="year"></span> Kabon Garden Hotel. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close-lightbox="true"></div>
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="lightbox-close" type="button" data-close-lightbox="true">
+          <span aria-hidden="true">×</span>
+          <span class="sr-only">Close</span>
+        </button>
+        <img id="lightbox-img" alt="" />
+      </div>
+    </div>
+  </body>
+</html>
